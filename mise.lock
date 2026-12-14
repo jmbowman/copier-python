@@ -47,53 +47,53 @@ url = "https://github.com/microsoft/apm/releases/download/v0.35.1/apm-windows-x8
 url_api = "https://api.github.com/repos/microsoft/apm/releases/assets/737095996"
 
 [[tools."github:EtaCassiopeia/lid-tooling"]]
-version = "0.4.1"
+version = "0.5.0"
 backend = "github:EtaCassiopeia/lid-tooling"
 
 [tools."github:EtaCassiopeia/lid-tooling".options]
 asset_pattern = "lidc-x86_64-unknown-linux-gnu"
 
 [tools."github:EtaCassiopeia/lid-tooling"."platforms.linux-arm64"]
-checksum = "sha256:0a4e3eaff2ac06859f99fd93388c4bd7ee7c7fbbcb2d2ee29f8dc44d2e779ada"
+checksum = "sha256:3dae6ae2db2514143bd35dc952915c629058bb8b6e876ccd627742d4f2eb65d8"
 checksum_source = "mise-versions"
-url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lidc-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/860885698"
+url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lidc-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/863691431"
 
 [tools."github:EtaCassiopeia/lid-tooling"."platforms.linux-arm64-musl"]
-checksum = "sha256:0a4e3eaff2ac06859f99fd93388c4bd7ee7c7fbbcb2d2ee29f8dc44d2e779ada"
+checksum = "sha256:3dae6ae2db2514143bd35dc952915c629058bb8b6e876ccd627742d4f2eb65d8"
 checksum_source = "mise-versions"
-url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lidc-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/860885698"
+url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lidc-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/863691431"
 
 [tools."github:EtaCassiopeia/lid-tooling"."platforms.linux-x64"]
-checksum = "sha256:0a4e3eaff2ac06859f99fd93388c4bd7ee7c7fbbcb2d2ee29f8dc44d2e779ada"
+checksum = "sha256:3dae6ae2db2514143bd35dc952915c629058bb8b6e876ccd627742d4f2eb65d8"
 checksum_source = "mise-versions"
-url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lidc-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/860885698"
+url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lidc-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/863691431"
 
 [tools."github:EtaCassiopeia/lid-tooling"."platforms.linux-x64-musl"]
-checksum = "sha256:0a4e3eaff2ac06859f99fd93388c4bd7ee7c7fbbcb2d2ee29f8dc44d2e779ada"
+checksum = "sha256:3dae6ae2db2514143bd35dc952915c629058bb8b6e876ccd627742d4f2eb65d8"
 checksum_source = "mise-versions"
-url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lidc-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/860885698"
+url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lidc-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/863691431"
 
 [tools."github:EtaCassiopeia/lid-tooling"."platforms.macos-arm64"]
-checksum = "sha256:0a4e3eaff2ac06859f99fd93388c4bd7ee7c7fbbcb2d2ee29f8dc44d2e779ada"
+checksum = "sha256:3dae6ae2db2514143bd35dc952915c629058bb8b6e876ccd627742d4f2eb65d8"
 checksum_source = "mise-versions"
-url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lidc-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/860885698"
+url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lidc-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/863691431"
 
 [tools."github:EtaCassiopeia/lid-tooling"."platforms.macos-x64"]
-checksum = "sha256:0a4e3eaff2ac06859f99fd93388c4bd7ee7c7fbbcb2d2ee29f8dc44d2e779ada"
+checksum = "sha256:3dae6ae2db2514143bd35dc952915c629058bb8b6e876ccd627742d4f2eb65d8"
 checksum_source = "mise-versions"
-url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lidc-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/860885698"
+url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lidc-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/863691431"
 
 [tools."github:EtaCassiopeia/lid-tooling"."platforms.windows-x64"]
-checksum = "sha256:0a4e3eaff2ac06859f99fd93388c4bd7ee7c7fbbcb2d2ee29f8dc44d2e779ada"
+checksum = "sha256:3dae6ae2db2514143bd35dc952915c629058bb8b6e876ccd627742d4f2eb65d8"
 checksum_source = "mise-versions"
-url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.4.1/lidc-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/860885698"
+url = "https://github.com/EtaCassiopeia/lid-tooling/releases/download/v0.5.0/lidc-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/EtaCassiopeia/lid-tooling/releases/assets/863691431"
 
 [[tools."github:kjanat/actionlint"]]
 version = "1.17.1"
