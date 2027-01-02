@@ -7,4 +7,4 @@ targets:
   - claude
 dependencies:
   apm:
-    - jmbowman/agentic_development#v0.3.1
+    - jmbowman/agentic_development#v0.4.0

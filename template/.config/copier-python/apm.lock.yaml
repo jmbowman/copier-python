@@ -1,38 +1,159 @@
 lockfile_version: '1'
-apm_version: 0.35.0
+apm_version: 0.35.1
 dependencies:
 - repo_url: jmbowman/agentic_development
   name: agentic-development
   host: github.com
-  resolved_commit: 6218eed6079b86d1d5ca851f2cb3568e08f39474
-  resolved_ref: v0.3.1
+  resolved_commit: 7b0a051da4104c4c2a45fbb2f780c3c4d1b6f33d
+  resolved_ref: v0.4.0
   version: 0.0.0
   package_type: skill_bundle
   deployed_files:
+  - .claude/hooks/agentic_development/skills/session-wrap-up/hooks/subagent_notes.py
+  - .claude/skills/delivery-loop
+  - .claude/skills/delivery-loop/LICENSE.txt
+  - .claude/skills/delivery-loop/SKILL.md
+  - .claude/skills/delivery-loop/references/briefs.md
+  - .claude/skills/delivery-loop/references/hand-back.md
+  - .claude/skills/delivery-loop/references/review-log.md
+  - .claude/skills/delivery-loop/references/review-loop.md
+  - .claude/skills/delivery-loop/references/slice.md
+  - .claude/skills/delivery-loop/references/stops.md
+  - .claude/skills/delivery-loop/rules/backlog.md
+  - .claude/skills/delivery-loop/rules/cadence.md
+  - .claude/skills/delivery-loop/rules/commits.md
+  - .claude/skills/delivery-loop/rules/review-loops.md
+  - .claude/skills/delivery-loop/rules/steps.md
   - .claude/skills/prior-art-search
   - .claude/skills/prior-art-search/LICENSE.txt
   - .claude/skills/prior-art-search/SKILL.md
+  - .claude/skills/prior-art-search/references/harvester.md
   - .claude/skills/prior-art-search/references/note-template.md
+  - .claude/skills/prior-art-search/references/papers.md
+  - .claude/skills/prior-art-search/references/relay.md
+  - .claude/skills/prior-art-search/references/report-template.md
+  - .claude/skills/prior-art-search/references/settings.example.toml
   - .claude/skills/prior-art-search/references/sources.md
   - .claude/skills/prior-art-search/references/verification.md
+  - .claude/skills/prior-art-search/rules/trigger.md
+  - .claude/skills/prior-art-search/scripts/harvest.py
+  - .claude/skills/prior-art-search/scripts/harvest.py.lock
+  - .claude/skills/session-wrap-up
+  - .claude/skills/session-wrap-up/LICENSE.txt
+  - .claude/skills/session-wrap-up/NOTICE
+  - .claude/skills/session-wrap-up/SKILL.md
+  - .claude/skills/session-wrap-up/hooks/subagent_notes.py
+  - .claude/skills/session-wrap-up/references/routing.md
+  - .claude/skills/session-wrap-up/references/subagent-notes-hooks.md
+  - .claude/skills/session-wrap-up/references/tasks.md
+  - .claude/skills/task-tracker
+  - .claude/skills/task-tracker/LICENSE.txt
+  - .claude/skills/task-tracker/SKILL.md
+  - .claude/skills/task-tracker/references/task-format.md
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/LICENSE-APACHE
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/LICENSE-MIT
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/__init__.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_api.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_convert.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_document.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_errors.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_limits.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_native.pyi
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/__init__.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_construct.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_decode.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_edit.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_emit.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_events.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_handle.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_parser.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_patch.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_prepare.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_resolve.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_resolve11.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_tree.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_write.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_types.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_yaml11.py
+  - .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/py.typed
+  - .claude/skills/task-tracker/scripts/tasks.py
   deployed_file_hashes:
+    .claude/hooks/agentic_development/skills/session-wrap-up/hooks/subagent_notes.py: sha256:93da0669dfc21319f3b18b585b3540de8bdaecb3221c449413e11e20724ee9f4
+    .claude/skills/delivery-loop/LICENSE.txt: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .claude/skills/delivery-loop/SKILL.md: sha256:add57c48159481df396e78f902e36baebf8ea8d4f2a62f49fb284517a20ec9b7
+    .claude/skills/delivery-loop/references/briefs.md: sha256:eed9273b9ce0f05bc99e1197f3c09d1e689f15f926fdc12f8bd52cc27dedea7c
+    .claude/skills/delivery-loop/references/hand-back.md: sha256:53f31947901eaa78ed2e950984a9184c4d90f376bf23c9b0e0cd82bef0c418b0
+    .claude/skills/delivery-loop/references/review-log.md: sha256:2b03743b3866a27fc05e305205fc05815abf585fad41466bb1672a88219c3127
+    .claude/skills/delivery-loop/references/review-loop.md: sha256:a9ec11144356655461a99cd58c21d16d1636c87fdcdd93960e13ace116e1f768
+    .claude/skills/delivery-loop/references/slice.md: sha256:b1ce3a75132751bb5eda66f1ac015b3f2e5f6667e14c9e7776e702b3a39c33a2
+    .claude/skills/delivery-loop/references/stops.md: sha256:c3c8edefa86507974e895fdd40f10b8cda194c76c2cfe4e442209410562d4f1c
+    .claude/skills/delivery-loop/rules/backlog.md: sha256:9df614e98823f1c5fca1b33a08b47491fb92da4722cc74307b6f6a212ecdd637
+    .claude/skills/delivery-loop/rules/cadence.md: sha256:36024b0ad2e5c76831b908c339351127c8679fdc9b3994d7081918c064aee417
+    .claude/skills/delivery-loop/rules/commits.md: sha256:888fd2450d9bbdff8dc08b856d3d8d6bed6bbe97744299d9aa18a62262cf8c37
+    .claude/skills/delivery-loop/rules/review-loops.md: sha256:cf4869a4b70fe5d493b6a155191e90cae57c995a01f249acb2b33addc6826bb7
+    .claude/skills/delivery-loop/rules/steps.md: sha256:f3182a068358681efafc8bccce7567992b28b8f080ddb5881979dcfad291464a
     .claude/skills/prior-art-search/LICENSE.txt: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-    .claude/skills/prior-art-search/SKILL.md: sha256:20b61fd9d34e4c37c43879883d67c382787f44fcc2fba0ca4751c285f7dc15f5
-    .claude/skills/prior-art-search/references/note-template.md: sha256:33bc154282037d96f9f6e06ae3d4ba906d4347bfe436eb7299606ac571bdcc90
-    .claude/skills/prior-art-search/references/sources.md: sha256:9ff45c37b8dcb19be905ac7deb5a9f99beadd8c1d186a5614ad8096b455deaeb
-    .claude/skills/prior-art-search/references/verification.md: sha256:1656165a51ba87b36415a7ca7ea42a4596480f9eeb2c074a18bcbf233c905950
-  content_hash: sha256:a7ad87323b372092674d48cdd78488840b2022faac610125c1b5bb4d1cd6afc4
+    .claude/skills/prior-art-search/SKILL.md: sha256:2967640010b5dd118126bcd205921e7cbbbc022fa45e5a9fbcb3f70868d3c5ce
+    .claude/skills/prior-art-search/references/harvester.md: sha256:94a5a1becdd28e04a470a60163a3ee825f29624fdb8471e417b95cee297ed412
+    .claude/skills/prior-art-search/references/note-template.md: sha256:74a3d57e4a517a3803a3637329d4b05c897343e7d1ea4521f68617993617708a
+    .claude/skills/prior-art-search/references/papers.md: sha256:30c15161d1847109080b9f322cd2fd799449304bee0c45cd17c41c82bf9d196a
+    .claude/skills/prior-art-search/references/relay.md: sha256:08c9a38039cf7e52fc23dea5d71126e67ea6214ae6f0ec8336307f44cc46f42e
+    .claude/skills/prior-art-search/references/report-template.md: sha256:e95309808af5965ca30dafbfc63233d8167449ccc95b11f011e13848b5a682ec
+    .claude/skills/prior-art-search/references/settings.example.toml: sha256:2f5b30bfbc78255efb0855829b8ce5a6567a4387a70ca677e1a27306502336f8
+    .claude/skills/prior-art-search/references/sources.md: sha256:231f5dc24482e1b0828dcb8e85bec5dd7c668240b40788f7578fe41dcdadfb6d
+    .claude/skills/prior-art-search/references/verification.md: sha256:36c7786d5359adbf9a1e420d9b3ed758c72c2dbf6439ed5e94876591326b4d20
+    .claude/skills/prior-art-search/rules/trigger.md: sha256:b6d510667ce6f67dbdc90c54ac24085abda900039e4080eaa646149904e98e37
+    .claude/skills/prior-art-search/scripts/harvest.py: sha256:f34c89c200b83b94cc007c20fd998da448484412b2cebaf03c9cbebf29c475cf
+    .claude/skills/prior-art-search/scripts/harvest.py.lock: sha256:080b4828898c552d98f508195bc0420a9a27dd4aa2cc7e16132d295e61383737
+    .claude/skills/session-wrap-up/LICENSE.txt: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .claude/skills/session-wrap-up/NOTICE: sha256:e4797f0c23b3317f612c912abfa7520ec28dce37117e26b2e7776cfec3877abf
+    .claude/skills/session-wrap-up/SKILL.md: sha256:e70ac424a367846457b19c6a2c023dd5fdb45d94ce12b35e98b825d36eea7542
+    .claude/skills/session-wrap-up/hooks/subagent_notes.py: sha256:93da0669dfc21319f3b18b585b3540de8bdaecb3221c449413e11e20724ee9f4
+    .claude/skills/session-wrap-up/references/routing.md: sha256:81fc89406d695d4a6c485134b9962d580d52eef6319de1a3428e1a4ccdb85a02
+    .claude/skills/session-wrap-up/references/subagent-notes-hooks.md: sha256:d34ad5b2337d314a7d3b2856218ba17528523d169da3ff2e44c43bf7d8ab349a
+    .claude/skills/session-wrap-up/references/tasks.md: sha256:ca580799943eb7f8f5786a2d0582a0ed0582c607d56cb716471477fb1f1eb572
+    .claude/skills/task-tracker/LICENSE.txt: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .claude/skills/task-tracker/SKILL.md: sha256:a924285db7043534cd09629de533e8f53d2296f4c1d34ab3f30481eb9c348bb4
+    .claude/skills/task-tracker/references/task-format.md: sha256:bae43a5ab8680f67e053fe284cb4119ebe1278a9bd813f14c33a89b3701b9e6b
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/LICENSE-APACHE: sha256:a10fc94c033ca10ec31bd7f4b68c080e4b76e21fc8d7249ff9efd8680ef1eca6
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/LICENSE-MIT: sha256:01246e0bb0bcb4b23b8962bb01e819a147a7b5597c1b509cc91e6cf2f11c11a1
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/__init__.py: sha256:7dd8ff26c4a118020e3ecb591a02628f12c73ebbe8fbe48b34ceb6c1c6c1457b
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_api.py: sha256:c558053b960cb6f1f566042116325f557c0df37885fb0f939551a68b302c3edc
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_convert.py: sha256:5c8c0a33339142ea1ca8ebdaef3d51b7dc951a0fb70c1e3e2f0ce82afeeda0e0
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_document.py: sha256:3e26368e9708c32bc6e1e9b933c4e1684e7b69769646d8faa0686a9384769ccc
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_errors.py: sha256:70ccb6e240a21b9d69096bb4eeadf166048c7489ba294c0d6269318dc1e10131
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_limits.py: sha256:d176f31d215d9b9e69eb47bfbba6ddee3eeef03a302333d7cf0a033dde507577
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_native.pyi: sha256:46e5bf9e62348acd530e658d11f0c249680225a6d019376820016c00617397bb
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/__init__.py: sha256:8c9d4fad15988614494d92247035f9c461d9a55cca6eed75e6e5e6688f98e41d
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_construct.py: sha256:41563050b96cc688cee575cecab475dd0841d3fcfb9832fbc018f5b12527d6fb
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_decode.py: sha256:914cda58c9161a708d508036ed6776f0a5a631cc6a17531569f0f38f26ec33ec
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_edit.py: sha256:9365f7726266d5846537ebf973dde18480254a8f31d182cb02f1834f62312775
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_emit.py: sha256:6d366a034cff578459aae81b8c48c19cbb7bf7fbc060aca40cbb369651b005ed
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_events.py: sha256:b2e88221ee5c21493e0e8807b337720f3f9e820f093ef469233e83040b2da899
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_handle.py: sha256:48b2df4915c30ef000caf013ae4a095752322b3f53552ba532dcd7f2ed4d8e67
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_parser.py: sha256:1a6529d32b8a3fa8f8642be02bb08b4eb2c327f92b9625139ed15d5a78d41209
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_patch.py: sha256:12e12200959ab024ce6131c993b22cc3c4de76253c9ec4b5c250e77d9c2a3a61
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_prepare.py: sha256:dd3942995caefa2facc03d871a08bba0e177a2261d6a19ea0d6ff97a07b23747
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_resolve.py: sha256:db55fc69504932b07fb19f94f42221412c95a2355f55b37830c27a72cc325594
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_resolve11.py: sha256:8c2451f13e589591b85b19fc05ea165321cd3cc34e2ac74eb81f99720b794f64
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_tree.py: sha256:581ef72c598ed4c9b9bb7766bdab56210ea42a6d4d7a1d6c532793893a17030a
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_write.py: sha256:76afe83c191f9ccc1ad81d2aa6b11556f60f594cbbd1c211309ec9852f924530
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_types.py: sha256:e303ada3d0ec891df33fc191a26eb6cc0e15b288ab12e12ea54ab0bd9f602ec4
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_yaml11.py: sha256:2156eb8a50b1c2e4373bd0fabd74b07110889de1e36b60516ad0765af0a104c8
+    .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/py.typed: sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    .claude/skills/task-tracker/scripts/tasks.py: sha256:264e350f12bfd060b0423b0229856ead8759a63aadc26d1441a15d2e9387f1d4
+  content_hash: sha256:7d0659b60c9be2b3c3c499b572a92a154529686649421da84c40d2e71bac2e94
 - repo_url: jszmajda/lid
   name: linked-intent-dev
   host: github.com
-  resolved_commit: 533ceaa3ab4dfc371a38fb13f10d47e8f7123da5
-  resolved_ref: v1.4.0
-  version: 1.4.0
+  resolved_commit: 3aade3258d238ee99ec5b5642b0c5d21da754f60
+  resolved_ref: v1.4.7
+  version: 1.4.7
   virtual_path: plugins/linked-intent-dev
   is_virtual: true
   depth: 2
   resolved_by: jmbowman/agentic_development
-  package_type: skill_bundle
+  package_type: marketplace_plugin
   deployed_files:
   - .claude/skills/lid-coach
   - .claude/skills/lid-coach/SKILL.md
@@ -49,32 +170,173 @@ dependencies:
   - .claude/skills/linked-intent-dev/references/ears-syntax.md
   - .claude/skills/linked-intent-dev/references/hld-template.md
   - .claude/skills/linked-intent-dev/references/lld-templates.md
+  - .claude/skills/linked-intent-dev/references/tour-offer.md
+  - .claude/skills/linked-intent-dev/references/tour-topics.md
+  - .claude/skills/linked-intent-dev/references/tour.md
   - .claude/skills/update-lid
   - .claude/skills/update-lid/SKILL.md
   - .claude/skills/update-lid/evals/evals.json
   - .claude/skills/update-lid/references/agents-md-template.md
   - .claude/skills/update-lid/references/workflow-doc.md
   deployed_file_hashes:
-    .claude/skills/lid-coach/SKILL.md: sha256:873d7e81a8f0bc6cfb05d78897f01de7f295712633dff2603eca6591f1198fba
-    .claude/skills/lid-coach/evals/evals.json: sha256:77ce1bc0c53aedfd5de2987e0dc33160f7061db3201468fdd11abedaaeb3eb19
+    .claude/skills/lid-coach/SKILL.md: sha256:bd5c6aefa1ff52add03a171eae9d1c9c549e64336ccc4bf942a465799ebdd714
+    .claude/skills/lid-coach/evals/evals.json: sha256:287e4227674030c73d7c254f6c69da653a84a01471d9990bc14ba43997970d62
     .claude/skills/lid-coach/references/conversational-guidance.md: sha256:ae237b4dcac6c4af05dce6fc12450f7982dc225067cd837c68e5032ad653262b
     .claude/skills/lid-coach/references/follow-up-turns.md: sha256:0a88a1badc8c4a3206386a36cea3816c7f3af1a4430abda60a0b6a899953b5dd
-    .claude/skills/lid-coach/references/lid-faq.md: sha256:9b256e4c46c50b662b379b1dcde21d4600ccf4232755454da78a6a4a98059aa6
+    .claude/skills/lid-coach/references/lid-faq.md: sha256:eb8dbefc6dd23055e0fac4ba074aac8798bf955ff29fdad5ed2e25d7f9b4f1c0
     .claude/skills/lid-coach/references/sampling.md: sha256:62cbf65cf218fcc034a356447dadd7b3537c32247ba91e35dbd2fa9ef234e4bc
-    .claude/skills/linked-intent-dev/SKILL.md: sha256:ea2dde2d8b65baca878a9590f818bd99c9717e529aca344bb11730357125ae4a
-    .claude/skills/linked-intent-dev/evals/evals.json: sha256:99c2e779a878b62b9aa6b49c98feb97dbf55e7cecd11337fa1cee0fce0306101
-    .claude/skills/linked-intent-dev/references/capability-flags.md: sha256:99ca53133c8de10563e21eb1afe3efdb63e341bdadd5482ec1c505a24dfad149
+    .claude/skills/linked-intent-dev/SKILL.md: sha256:df7414621b5279dd2394747c5465b019b04a4f4908a5910f3393dd4bdd82b58d
+    .claude/skills/linked-intent-dev/evals/evals.json: sha256:0790dc4e95bace6aa6842a80fbd0182b818547121d9f62c3dceeb51a9ca4ac19
+    .claude/skills/linked-intent-dev/references/capability-flags.md: sha256:a035b78da34ad2839628e5cfb60a740412e6db0983668e1f9befd1e942cdcfbd
     .claude/skills/linked-intent-dev/references/decision-doc-template.md: sha256:057ffed75e3528afce110da689bfb69b48d1afcb18f3bec546ebe051767cc58e
     .claude/skills/linked-intent-dev/references/ears-syntax.md: sha256:6e15b0708528805d00309eb1dfdd7a14d76ac64e21d7cdd0d300a5ed0199f904
     .claude/skills/linked-intent-dev/references/hld-template.md: sha256:f06557b1a0cf8831bc00b2fc336eb25fe7d953b39770d293ed4f6b4f1a78b5ca
     .claude/skills/linked-intent-dev/references/lld-templates.md: sha256:788958fe9e82c61785b2fbcb241f3c8ace7fd46723d4bc540cf0f94253cdac0b
-    .claude/skills/update-lid/SKILL.md: sha256:c47475501afeead6a2143e410392d8a000f518df00c7a98d9ac51dbe2b2e19be
-    .claude/skills/update-lid/evals/evals.json: sha256:0f354f4e1ddc47b9f358d233b0ee75de5e77e3868b23ca1fdc28bf093e102190
+    .claude/skills/linked-intent-dev/references/tour-offer.md: sha256:8a2de672621bab87d650f8245bb987333f82f1867c056d5875a0be3dfeefc12f
+    .claude/skills/linked-intent-dev/references/tour-topics.md: sha256:d5b2cc75ebfa8e1da94ad66ba236beed10dcb0152139077240ba3aaece802ddf
+    .claude/skills/linked-intent-dev/references/tour.md: sha256:4e97321c6eb24210e4f2fc44518665c2cb9267233e8a3521a099f4f4f2a4745f
+    .claude/skills/update-lid/SKILL.md: sha256:e2a3fdfd93c88426e8841ef0d0cc7e04eed114d8ab7d11af6060ae5cd619c06d
+    .claude/skills/update-lid/evals/evals.json: sha256:e6485744cfd48c2cacbc3bdcecd5bb9a5a74da7e62522f51325dc5d457d45770
     .claude/skills/update-lid/references/agents-md-template.md: sha256:972731120f897bee2e3631904a7c68e05f10b07e4634911a69c2e3945d90b460
-    .claude/skills/update-lid/references/workflow-doc.md: sha256:0c0869c4b9ad447b555a7cd32e06226f012c72fb82471439756474d4502a6f39
-  content_hash: sha256:15f00832647ca27f11f56dde78f3350ec27d47ca2f90b21a12eb5fcc5afee5f4
+    .claude/skills/update-lid/references/workflow-doc.md: sha256:95b50ab36b0ef336c7f68630aae7a0910317d7041f31d5b974a162d3d1e57493
+  content_hash: sha256:4475fc336af9a048f70cbfc35e55799aadf32b5c59763383ad95c04dd7122707
   declared_license: MIT
 deployments:
+- kind: project-relative
+  target: claude
+  value: .claude/hooks/agentic_development/skills/session-wrap-up/hooks/subagent_notes.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:93da0669dfc21319f3b18b585b3540de8bdaecb3221c449413e11e20724ee9f4
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/LICENSE.txt
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:add57c48159481df396e78f902e36baebf8ea8d4f2a62f49fb284517a20ec9b7
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/references/briefs.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:eed9273b9ce0f05bc99e1197f3c09d1e689f15f926fdc12f8bd52cc27dedea7c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/references/hand-back.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:53f31947901eaa78ed2e950984a9184c4d90f376bf23c9b0e0cd82bef0c418b0
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/references/review-log.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:2b03743b3866a27fc05e305205fc05815abf585fad41466bb1672a88219c3127
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/references/review-loop.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:a9ec11144356655461a99cd58c21d16d1636c87fdcdd93960e13ace116e1f768
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/references/slice.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:b1ce3a75132751bb5eda66f1ac015b3f2e5f6667e14c9e7776e702b3a39c33a2
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/references/stops.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:c3c8edefa86507974e895fdd40f10b8cda194c76c2cfe4e442209410562d4f1c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/rules/backlog.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:9df614e98823f1c5fca1b33a08b47491fb92da4722cc74307b6f6a212ecdd637
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/rules/cadence.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:36024b0ad2e5c76831b908c339351127c8679fdc9b3994d7081918c064aee417
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/rules/commits.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:888fd2450d9bbdff8dc08b856d3d8d6bed6bbe97744299d9aa18a62262cf8c37
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/rules/review-loops.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:cf4869a4b70fe5d493b6a155191e90cae57c995a01f249acb2b33addc6826bb7
+- kind: project-relative
+  target: claude
+  value: .claude/skills/delivery-loop/rules/steps.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:f3182a068358681efafc8bccce7567992b28b8f080ddb5881979dcfad291464a
 - kind: project-relative
   target: claude
   value: .claude/skills/lid-coach
@@ -92,7 +354,7 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:873d7e81a8f0bc6cfb05d78897f01de7f295712633dff2603eca6591f1198fba
+  content_hash: sha256:bd5c6aefa1ff52add03a171eae9d1c9c549e64336ccc4bf942a465799ebdd714
 - kind: project-relative
   target: claude
   value: .claude/skills/lid-coach/evals/evals.json
@@ -101,7 +363,7 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:77ce1bc0c53aedfd5de2987e0dc33160f7061db3201468fdd11abedaaeb3eb19
+  content_hash: sha256:287e4227674030c73d7c254f6c69da653a84a01471d9990bc14ba43997970d62
 - kind: project-relative
   target: claude
   value: .claude/skills/lid-coach/references/conversational-guidance.md
@@ -128,7 +390,7 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:9b256e4c46c50b662b379b1dcde21d4600ccf4232755454da78a6a4a98059aa6
+  content_hash: sha256:eb8dbefc6dd23055e0fac4ba074aac8798bf955ff29fdad5ed2e25d7f9b4f1c0
 - kind: project-relative
   target: claude
   value: .claude/skills/lid-coach/references/sampling.md
@@ -155,7 +417,7 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:ea2dde2d8b65baca878a9590f818bd99c9717e529aca344bb11730357125ae4a
+  content_hash: sha256:df7414621b5279dd2394747c5465b019b04a4f4908a5910f3393dd4bdd82b58d
 - kind: project-relative
   target: claude
   value: .claude/skills/linked-intent-dev/evals/evals.json
@@ -164,7 +426,7 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:99c2e779a878b62b9aa6b49c98feb97dbf55e7cecd11337fa1cee0fce0306101
+  content_hash: sha256:0790dc4e95bace6aa6842a80fbd0182b818547121d9f62c3dceeb51a9ca4ac19
 - kind: project-relative
   target: claude
   value: .claude/skills/linked-intent-dev/references/capability-flags.md
@@ -173,7 +435,7 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:99ca53133c8de10563e21eb1afe3efdb63e341bdadd5482ec1c505a24dfad149
+  content_hash: sha256:a035b78da34ad2839628e5cfb60a740412e6db0983668e1f9befd1e942cdcfbd
 - kind: project-relative
   target: claude
   value: .claude/skills/linked-intent-dev/references/decision-doc-template.md
@@ -212,6 +474,33 @@ deployments:
   content_hash: sha256:788958fe9e82c61785b2fbcb241f3c8ace7fd46723d4bc540cf0f94253cdac0b
 - kind: project-relative
   target: claude
+  value: .claude/skills/linked-intent-dev/references/tour-offer.md
+  runtime: null
+  scope: project
+  owners:
+  - jszmajda/lid/plugins/linked-intent-dev
+  active_owner: jszmajda/lid/plugins/linked-intent-dev
+  content_hash: sha256:8a2de672621bab87d650f8245bb987333f82f1867c056d5875a0be3dfeefc12f
+- kind: project-relative
+  target: claude
+  value: .claude/skills/linked-intent-dev/references/tour-topics.md
+  runtime: null
+  scope: project
+  owners:
+  - jszmajda/lid/plugins/linked-intent-dev
+  active_owner: jszmajda/lid/plugins/linked-intent-dev
+  content_hash: sha256:d5b2cc75ebfa8e1da94ad66ba236beed10dcb0152139077240ba3aaece802ddf
+- kind: project-relative
+  target: claude
+  value: .claude/skills/linked-intent-dev/references/tour.md
+  runtime: null
+  scope: project
+  owners:
+  - jszmajda/lid/plugins/linked-intent-dev
+  active_owner: jszmajda/lid/plugins/linked-intent-dev
+  content_hash: sha256:4e97321c6eb24210e4f2fc44518665c2cb9267233e8a3521a099f4f4f2a4745f
+- kind: project-relative
+  target: claude
   value: .claude/skills/prior-art-search
   runtime: null
   scope: project
@@ -236,7 +525,16 @@ deployments:
   owners:
   - jmbowman/agentic_development
   active_owner: jmbowman/agentic_development
-  content_hash: sha256:20b61fd9d34e4c37c43879883d67c382787f44fcc2fba0ca4751c285f7dc15f5
+  content_hash: sha256:2967640010b5dd118126bcd205921e7cbbbc022fa45e5a9fbcb3f70868d3c5ce
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prior-art-search/references/harvester.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:94a5a1becdd28e04a470a60163a3ee825f29624fdb8471e417b95cee297ed412
 - kind: project-relative
   target: claude
   value: .claude/skills/prior-art-search/references/note-template.md
@@ -245,7 +543,43 @@ deployments:
   owners:
   - jmbowman/agentic_development
   active_owner: jmbowman/agentic_development
-  content_hash: sha256:33bc154282037d96f9f6e06ae3d4ba906d4347bfe436eb7299606ac571bdcc90
+  content_hash: sha256:74a3d57e4a517a3803a3637329d4b05c897343e7d1ea4521f68617993617708a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prior-art-search/references/papers.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:30c15161d1847109080b9f322cd2fd799449304bee0c45cd17c41c82bf9d196a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prior-art-search/references/relay.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:08c9a38039cf7e52fc23dea5d71126e67ea6214ae6f0ec8336307f44cc46f42e
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prior-art-search/references/report-template.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:e95309808af5965ca30dafbfc63233d8167449ccc95b11f011e13848b5a682ec
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prior-art-search/references/settings.example.toml
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:2f5b30bfbc78255efb0855829b8ce5a6567a4387a70ca677e1a27306502336f8
 - kind: project-relative
   target: claude
   value: .claude/skills/prior-art-search/references/sources.md
@@ -254,7 +588,7 @@ deployments:
   owners:
   - jmbowman/agentic_development
   active_owner: jmbowman/agentic_development
-  content_hash: sha256:9ff45c37b8dcb19be905ac7deb5a9f99beadd8c1d186a5614ad8096b455deaeb
+  content_hash: sha256:231f5dc24482e1b0828dcb8e85bec5dd7c668240b40788f7578fe41dcdadfb6d
 - kind: project-relative
   target: claude
   value: .claude/skills/prior-art-search/references/verification.md
@@ -263,7 +597,385 @@ deployments:
   owners:
   - jmbowman/agentic_development
   active_owner: jmbowman/agentic_development
-  content_hash: sha256:1656165a51ba87b36415a7ca7ea42a4596480f9eeb2c074a18bcbf233c905950
+  content_hash: sha256:36c7786d5359adbf9a1e420d9b3ed758c72c2dbf6439ed5e94876591326b4d20
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prior-art-search/rules/trigger.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:b6d510667ce6f67dbdc90c54ac24085abda900039e4080eaa646149904e98e37
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prior-art-search/scripts/harvest.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:f34c89c200b83b94cc007c20fd998da448484412b2cebaf03c9cbebf29c475cf
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prior-art-search/scripts/harvest.py.lock
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:080b4828898c552d98f508195bc0420a9a27dd4aa2cc7e16132d295e61383737
+- kind: project-relative
+  target: claude
+  value: .claude/skills/session-wrap-up
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/session-wrap-up/LICENSE.txt
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: claude
+  value: .claude/skills/session-wrap-up/NOTICE
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:e4797f0c23b3317f612c912abfa7520ec28dce37117e26b2e7776cfec3877abf
+- kind: project-relative
+  target: claude
+  value: .claude/skills/session-wrap-up/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:e70ac424a367846457b19c6a2c023dd5fdb45d94ce12b35e98b825d36eea7542
+- kind: project-relative
+  target: claude
+  value: .claude/skills/session-wrap-up/hooks/subagent_notes.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:93da0669dfc21319f3b18b585b3540de8bdaecb3221c449413e11e20724ee9f4
+- kind: project-relative
+  target: claude
+  value: .claude/skills/session-wrap-up/references/routing.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:81fc89406d695d4a6c485134b9962d580d52eef6319de1a3428e1a4ccdb85a02
+- kind: project-relative
+  target: claude
+  value: .claude/skills/session-wrap-up/references/subagent-notes-hooks.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:d34ad5b2337d314a7d3b2856218ba17528523d169da3ff2e44c43bf7d8ab349a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/session-wrap-up/references/tasks.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:ca580799943eb7f8f5786a2d0582a0ed0582c607d56cb716471477fb1f1eb572
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/LICENSE.txt
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:a924285db7043534cd09629de533e8f53d2296f4c1d34ab3f30481eb9c348bb4
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/references/task-format.md
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:bae43a5ab8680f67e053fe284cb4119ebe1278a9bd813f14c33a89b3701b9e6b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/LICENSE-APACHE
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:a10fc94c033ca10ec31bd7f4b68c080e4b76e21fc8d7249ff9efd8680ef1eca6
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/LICENSE-MIT
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:01246e0bb0bcb4b23b8962bb01e819a147a7b5597c1b509cc91e6cf2f11c11a1
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/__init__.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:7dd8ff26c4a118020e3ecb591a02628f12c73ebbe8fbe48b34ceb6c1c6c1457b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_api.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:c558053b960cb6f1f566042116325f557c0df37885fb0f939551a68b302c3edc
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_convert.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:5c8c0a33339142ea1ca8ebdaef3d51b7dc951a0fb70c1e3e2f0ce82afeeda0e0
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_document.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:3e26368e9708c32bc6e1e9b933c4e1684e7b69769646d8faa0686a9384769ccc
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_errors.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:70ccb6e240a21b9d69096bb4eeadf166048c7489ba294c0d6269318dc1e10131
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_limits.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:d176f31d215d9b9e69eb47bfbba6ddee3eeef03a302333d7cf0a033dde507577
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_native.pyi
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:46e5bf9e62348acd530e658d11f0c249680225a6d019376820016c00617397bb
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/__init__.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:8c9d4fad15988614494d92247035f9c461d9a55cca6eed75e6e5e6688f98e41d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_construct.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:41563050b96cc688cee575cecab475dd0841d3fcfb9832fbc018f5b12527d6fb
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_decode.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:914cda58c9161a708d508036ed6776f0a5a631cc6a17531569f0f38f26ec33ec
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_edit.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:9365f7726266d5846537ebf973dde18480254a8f31d182cb02f1834f62312775
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_emit.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:6d366a034cff578459aae81b8c48c19cbb7bf7fbc060aca40cbb369651b005ed
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_events.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:b2e88221ee5c21493e0e8807b337720f3f9e820f093ef469233e83040b2da899
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_handle.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:48b2df4915c30ef000caf013ae4a095752322b3f53552ba532dcd7f2ed4d8e67
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_parser.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:1a6529d32b8a3fa8f8642be02bb08b4eb2c327f92b9625139ed15d5a78d41209
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_patch.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:12e12200959ab024ce6131c993b22cc3c4de76253c9ec4b5c250e77d9c2a3a61
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_prepare.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:dd3942995caefa2facc03d871a08bba0e177a2261d6a19ea0d6ff97a07b23747
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_resolve.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:db55fc69504932b07fb19f94f42221412c95a2355f55b37830c27a72cc325594
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_resolve11.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:8c2451f13e589591b85b19fc05ea165321cd3cc34e2ac74eb81f99720b794f64
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_tree.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:581ef72c598ed4c9b9bb7766bdab56210ea42a6d4d7a1d6c532793893a17030a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_pure/_write.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:76afe83c191f9ccc1ad81d2aa6b11556f60f594cbbd1c211309ec9852f924530
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_types.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:e303ada3d0ec891df33fc191a26eb6cc0e15b288ab12e12ea54ab0bd9f602ec4
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/_yaml11.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:2156eb8a50b1c2e4373bd0fabd74b07110889de1e36b60516ad0765af0a104c8
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/_vendor/oneyaml-python/src/oneyaml/py.typed
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+- kind: project-relative
+  target: claude
+  value: .claude/skills/task-tracker/scripts/tasks.py
+  runtime: null
+  scope: project
+  owners:
+  - jmbowman/agentic_development
+  active_owner: jmbowman/agentic_development
+  content_hash: sha256:264e350f12bfd060b0423b0229856ead8759a63aadc26d1441a15d2e9387f1d4
 - kind: project-relative
   target: claude
   value: .claude/skills/update-lid
@@ -281,7 +993,7 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:c47475501afeead6a2143e410392d8a000f518df00c7a98d9ac51dbe2b2e19be
+  content_hash: sha256:e2a3fdfd93c88426e8841ef0d0cc7e04eed114d8ab7d11af6060ae5cd619c06d
 - kind: project-relative
   target: claude
   value: .claude/skills/update-lid/evals/evals.json
@@ -290,7 +1002,7 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:0f354f4e1ddc47b9f358d233b0ee75de5e77e3868b23ca1fdc28bf093e102190
+  content_hash: sha256:e6485744cfd48c2cacbc3bdcecd5bb9a5a74da7e62522f51325dc5d457d45770
 - kind: project-relative
   target: claude
   value: .claude/skills/update-lid/references/agents-md-template.md
@@ -308,4 +1020,4 @@ deployments:
   owners:
   - jszmajda/lid/plugins/linked-intent-dev
   active_owner: jszmajda/lid/plugins/linked-intent-dev
-  content_hash: sha256:0c0869c4b9ad447b555a7cd32e06226f012c72fb82471439756474d4502a6f39
+  content_hash: sha256:95b50ab36b0ef336c7f68630aae7a0910317d7041f31d5b974a162d3d1e57493
